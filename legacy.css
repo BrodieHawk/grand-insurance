@@ -1,0 +1,57 @@
+/* Pages carried over from the original grandcommercialinsurance.com site */
+.legacy-page h1 { max-width: 22ch; }
+.legacy { max-width: 860px; margin-top: 2rem; color: var(--muted); font-size: 1.02rem; }
+.legacy h2 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); letter-spacing: -.03em; color: var(--text); margin: 2rem 0 1rem; }
+.legacy h3 { color: var(--text); margin: 1.8rem 0 .8rem; }
+.legacy strong, .legacy b { color: var(--text); }
+.legacy a { color: var(--gold); text-underline-offset: .22em; }
+.legacy ul, .legacy ol { padding-left: 1.3rem; }
+.legacy li { margin-bottom: .45rem; }
+.legacy hr { border: 0; border-top: 1px solid var(--line); margin: 1.6rem 0; }
+.legacy .pic { float: right; width: min(40%, 240px); height: auto; margin: .3rem 0 1rem 1.6rem; border-radius: 12px; border: 1px solid var(--line); }
+.legacy form { margin-top: 1.4rem; padding: clamp(1.1rem, 3vw, 2rem); background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 20px 45px #0004; color: var(--text); }
+.legacy table { border-collapse: collapse; width: 100%; }
+.legacy td { padding: .45rem 1rem .45rem 0; vertical-align: top; }
+.legacy input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=reset]):not([type=hidden]),
+.legacy select, .legacy textarea {
+  min-height: 44px; max-width: 100%; border: 1px solid #53657a; border-radius: 8px; padding: .55rem .7rem;
+  font: inherit; font-size: 1rem; color: var(--text); background: var(--bg);
+}
+.legacy textarea { min-height: 90px; }
+.legacy input[type=checkbox], .legacy input[type=radio] { width: 18px; height: 18px; accent-color: var(--gold); vertical-align: middle; margin-right: .35rem; }
+.legacy :is(input, select, textarea):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.legacy input[type=submit], .legacy input[type=reset], .legacy button {
+  min-height: 48px; padding: .65rem 1.35rem; margin: .6rem .5rem 0 0; border-radius: 8px; font: 700 .92rem "DM Sans", system-ui, sans-serif; cursor: pointer;
+  background: var(--gold); color: #17130b; border: 1px solid var(--gold);
+}
+.legacy input[type=reset] { background: transparent; color: var(--text); border-color: #667991; }
+.legacy-page .noprint .button { cursor: pointer; }
+@media (max-width: 700px) {
+  .legacy table, .legacy tbody, .legacy tr, .legacy td { display: block; width: auto !important; }
+  .legacy td { padding: .2rem 0; }
+  .legacy input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=reset]), .legacy textarea { width: 100% !important; }
+  .legacy .pic { float: none; display: block; width: 100%; margin: 0 0 1rem; }
+}
+@media print {
+  .site-header, .site-footer, .noprint, .hero-image, .skip { display: none !important; }
+  body, .interior { background: #fff !important; color: #000 !important; }
+  .legacy, .legacy * { color: #000 !important; }
+  .legacy form { background: none; border: 0; box-shadow: none; padding: 0; }
+  .legacy input, .legacy textarea, .legacy select { background: #fff !important; border: 1px solid #000 !important; }
+  .interior h1 { font-size: 24pt; }
+}
+
+/* About page: details carried over from the original site */
+.about-more { padding-top: 0; }
+.about-more h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); }
+.trades { padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.trade-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.trade-list li { padding: .35rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--muted); font-size: .92rem; }
+.trade-more { color: var(--muted); margin-top: 1rem; }
+
+/* Email draft shown after submitting an older form */
+.legacy .draft-preview { margin-top: 1.2rem; }
+.legacy .draft-preview label { display: grid; gap: .4rem; font-weight: 700; }
+.legacy .draft-preview textarea { width: 100%; }
+.legacy .form-status { color: var(--muted); font-size: .92rem; }
+.legacy .lead-note { color: var(--muted); font-size: .92rem; }
