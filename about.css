@@ -97,3 +97,7 @@
   .js .ab-chips li { opacity: 0; transform: translateY(10px) scale(.96); transition: opacity .45s ease, transform .45s ease, border-color .2s, color .2s; }
   .js .is-in .ab-chips li { opacity: 1; transform: none; }
 }
+
+.ab-stack { display: grid; gap: 1.2rem; align-content: start; }
+.ab-more { margin: 1.1rem 0 0; }
+.ab-more a { color: var(--gold); font-weight: 700; }

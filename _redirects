@@ -14,6 +14,4 @@
 /requestcertprint.php /requestcertprint 301
 /workmansprint.php /workmansprint 301
 /thx.php /thx 301
-/healthcare.php /quote 301
-/healthcare /quote 301
-/healthcare.html /quote 301
+/healthcare.php /healthcare 301

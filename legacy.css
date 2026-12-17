@@ -55,3 +55,25 @@
 .legacy .draft-preview textarea { width: 100%; }
 .legacy .form-status { color: var(--muted); font-size: .92rem; }
 .legacy .lead-note { color: var(--muted); font-size: .92rem; }
+
+/* Home page: who we insure */
+.who-we-insure { padding-block: clamp(3.5rem, 7vw, 6rem); }
+.who-we-insure h2 { font-size: clamp(2rem, 4vw, 3.3rem); letter-spacing: -.045em; max-width: 20ch; margin-bottom: 2rem; }
+.who-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+.who-card { display: flex; flex-direction: column; padding: 1.8rem; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; transition: border-color .25s, transform .25s; }
+.who-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+.who-card.featured { background: linear-gradient(160deg, #2a2619, var(--panel) 60%); border-color: #edc47666; }
+.who-num { color: var(--gold); font: 800 1rem Manrope, system-ui, sans-serif; margin-bottom: 1.2rem; }
+.who-card h3 { font-size: 1.4rem; margin-bottom: .6rem; }
+.who-card p { color: var(--muted); margin: 0 0 1.3rem; }
+.who-link { margin-top: auto; color: var(--gold); font-weight: 700; }
+@media (max-width: 820px) { .who-cards { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .who-card { transition: none; } .who-card:hover { transform: none; } }
+
+/* Home care page */
+.hc-lead { max-width: 46rem; color: var(--muted); font-size: 1.12rem; margin: 1.4rem 0 2.4rem; }
+.hc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+.hc-card { padding: 1.8rem; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); }
+.hc-card h2 { font-size: 1.35rem; margin-bottom: .8rem; }
+.hc-card p { color: var(--muted); margin: 0 0 .9rem; }
+@media (max-width: 900px) { .hc-grid { grid-template-columns: 1fr; } }
